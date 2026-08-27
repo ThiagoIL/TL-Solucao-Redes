@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom glow and grid background effects */
+.bg-grid-pattern {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(59, 130, 246, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(59, 130, 246, 0.05) 1px, transparent 1px);
+}
+
+.bg-radial-gradient {
+  background: radial-gradient(circle at 50% 0%, rgba(37, 99, 235, 0.15) 0%, rgba(15, 23, 42, 0) 70%);
+}
+
+.led-blink {
+  animation: pulse-green 1.5s infinite;
+}
+
+@keyframes pulse-green {
+  0%, 100% { opacity: 1; filter: drop-shadow(0 0 4px #22c55e); }
+  50% { opacity: 0.35; filter: drop-shadow(0 0 1px #22c55e); }
+}
+
+@keyframes pulse-blue {
+  0%, 100% { opacity: 1; filter: drop-shadow(0 0 5px #3b82f6); }
+  50% { opacity: 0.4; filter: drop-shadow(0 0 2px #3b82f6); }
+}
+
+.led-blue {
+  animation: pulse-blue 1.2s infinite;
+}
+

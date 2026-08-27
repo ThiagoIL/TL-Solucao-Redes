@@ -1,0 +1,6 @@
+{
+  "name": "TL Soluções em Redes",
+  "description": "Assessoria, configuração e instalação de redes de computadores, cabeamento estruturado, servidores e segurança de rede com suporte especializado e agilidade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
